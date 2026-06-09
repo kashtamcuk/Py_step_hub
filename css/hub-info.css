@@ -1,0 +1,97 @@
+/* --- ФАЙЛ: hub-info.css --- */
+
+/* Контейнер для інформації про хаб (точно як велика плашка на скріншоті) */
+.contentBox {
+  width: 100%;
+  max-width: 750px;
+  /* Темно-зелений напівпрозорий фон, як на твоїх макетах */
+  background: rgba(21, 57, 36, 0.35); 
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  /* Дуже тонка і м'яка зелена рамка, замість яскравої білої */
+  border: 1px solid rgba(64, 249, 55, 0.12); 
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  box-sizing: border-box;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Головний заголовок — чистий білий колір із твого скріншоту */
+.contentBox h1 {
+  font-size: 3rem;
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #ffffff; 
+  font-weight: 700;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Підзаголовки секцій (наприклад: "Що це таке") */
+.contentBox h2 {
+  font-size: 1.6rem;
+  color: #ffffff;
+  /* М'яка зелена лінія зліва, яка вписується в інтерфейс */
+  border-left: 4px solid #1ba85d; 
+  padding-left: 15px;
+  margin-top: 35px;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+/* Основний текст */
+.contentBox p {
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85); /* Світлий, майже білий текст */
+  font-size: 16px;
+}
+
+/* Виділення назви */
+.contentBox p strong {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Списки можливостей хабу */
+.styled-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.styled-list li {
+  padding: 14px 0;
+  /* Ледь помітна лінія розділення між пунктами */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05); 
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+}
+
+/* Елегантні маркери списку */
+.check-list li::before {
+  content: "—"; /* Просте акуратне тире, щоб не перевантажувати дизайн */
+  color: #1ba85d; /* Стриманий зелений колір */
+  font-weight: bold;
+  display: inline-block; 
+  width: 1.5em;
+  margin-left: 5px;
+}
+
+/* Кастомізація кнопки "Назад" */
+.backButton {
+  margin-top: 35px;
+  /* Робимо її точно в стилі твоїх звичайних кнопок */
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+}
+
+/* Ефект наведення на кнопку "Назад" */
+.backButton:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
